@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Geist+Pixel&family=Yeon+Sung&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="/css/style.css" />
+        <title>회원가입</title>
+    </head>
+    <body>
+        <h1>🤖 회원가입</h1>
+
+        <div class="container">
+            <p>SKALA-FRONT 회원가입을 환영합니다.</p>
+            <form action="/html/signUpResult.html">
+                <fieldset class="signUpForm">
+                    <legend>계정 정보</legend>
+                    <p>
+                        <label for="userId">아이디: </label>
+                        <input
+                            type="text"
+                            placeholder="4~15자 영문/숫자"
+                            maxlength="15"
+                            minlength="4"
+                            required
+                        />
+                        <small>(필수)</small>
+                    </p>
+                    <p>
+                        <label for="userPwd">비밀번호: </label>
+                        <input
+                            type="password"
+                            placeholder="8자 이상 입력"
+                            minlength="8"
+                            required
+                        />
+                        <small>(필수)</small>
+                    </p>
+                    <p>
+                        <label for="userEmail">이메일: </label>
+                        <input type="email" />
+                        @
+                        <select name="emalDomain">
+                            <option value="naver.com">naver.com</option>
+                            <option value="gmail.com">gmail.com</option>
+                            <option value="daum.net">daum.net</option>
+                        </select>
+                    </p>
+                </fieldset>
+                <br />
+                <fieldset class="signUpForm">
+                    <legend>개인 프로필 정보</legend>
+                    <p>
+                        <label for="userName"
+                            >이름: <input type="text"
+                        /></label>
+                    </p>
+                    <p>
+                        <label for="birthDate"
+                            >생년월일: <input type="date"
+                        /></label>
+                    </p>
+                    <p>
+                        성별:
+                        <label for="gender"
+                            ><input
+                                type="radio"
+                                name="gender"
+                                value="male"
+                            />남성</label
+                        >
+                        <label for="gender"
+                            ><input
+                                type="radio"
+                                name="gender"
+                                value="female"
+                            />여성</label
+                        >
+                        <label for="gender"
+                            ><input
+                                type="radio"
+                                name="gender"
+                                value="none"
+                                checked
+                            />선택안함</label
+                        >
+                    </p>
+                    <p>
+                        관심 분야(중복 선택 가능): <br />
+                        <label
+                            ><input
+                                type="checkbox"
+                                name="interest"
+                                value="frontend"
+                            />웹 프론트엔드</label
+                        ><br />
+                        <label
+                            ><input
+                                type="checkbox"
+                                name="interest"
+                                value="backend"
+                            />백엔드 & 데이터베이스</label
+                        ><br />
+                        <label
+                            ><input
+                                type="checkbox"
+                                name="interest"
+                                value="uiux"
+                            />UI UX 디자인 표준</label
+                        ><br />
+                        <label
+                            ><input
+                                type="checkbox"
+                                name="interest"
+                                value="devops"
+                            />클라우드 및 인프라</label
+                        ><br />
+                    </p>
+                    <label for=""
+                        >가입경로:
+                        <select name="" id="path">
+                            <option value="none" selected>
+                                --선택해 주세요--
+                            </option>
+                            <option value="naver">네이버</option>
+                            <option value="google">구글</option>
+                        </select>
+                    </label>
+                </fieldset>
+                <br />
+
+                <fieldset class="signUpForm">
+                    <legend>자기소개</legend>
+                    <p>
+                        <label for="intro"
+                            >나를 표현하는 한 줄 소개 또는 가입 인사:</label
+                        ><br />
+                        <textarea
+                            name="intro"
+                            id="intro"
+                            rows="6"
+                            cols="60"
+                            placeholder="여기에 내용을 입력하세요 (최대 200자)"
+                        ></textarea>
+                    </p>
+                </fieldset>
+                <input type="submit" value="동의하고 회원가입" />
+                <input type="reset" value="다시 작성" />
+            </form>
+        </div>
+    </body>
+</html>
